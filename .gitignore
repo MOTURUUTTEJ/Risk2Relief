@@ -1,21 +1,53 @@
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
-# Editor settings
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp
+# Logs
 *.log
-*.tmp
-*.temp
+logs/
 
-# Python cache (common local tooling)
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+.npm/
+.pnpm-store/
+.yarn/
+.vite/
+
+# Python / Backend
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
 
-# Node dependency cache (if docs tooling is added later)
-node_modules/
+# Java / JVM
+.gradle/
+target/
+*.class
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Misc temporary files
+*.tmp
+*.swp
+*.swo
